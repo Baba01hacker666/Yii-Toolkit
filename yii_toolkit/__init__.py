@@ -1,0 +1,1 @@
+"""Yii Toolkit modular package."""
